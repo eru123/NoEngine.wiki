@@ -1,7 +1,5 @@
 
-# Installation
-
-### Insatll Via Composer
+### Install Via Composer
 ```bash
 composer require eru123/noengine
 ```
